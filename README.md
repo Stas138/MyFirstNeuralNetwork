@@ -38,4 +38,4 @@ How to use:
 
     answer = Net.forward(input_vector)
 
-This litle project have only RELU, Sin and Tangh
+This litle project have only RELU, Sin and Tanh
