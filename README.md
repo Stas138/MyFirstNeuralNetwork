@@ -2,6 +2,10 @@ This is my first neural network.
 
 How to use:
 
+0.Install:
+
+    pip install StasesNeuralNet
+
 1.Import
 
     from StasesNeuralNet import Network
